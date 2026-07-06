@@ -21,8 +21,6 @@ O layout foi planejado e prototipado no Figma buscando fugir do aspecto nativo e
 * **Navegação:** Menu lateral esquerdo simulando um ambiente de sistema/SaaS corporativo.
 * **Cards Arredondados:** Organização em blocos limpos para reduzir a carga cognitiva do usuário e focar a atenção nos KPIs.
 
-![Visualização do Dashboard](Dashboard_Chocolates.png)
-
 ---
 
 ## 📊 Principais Indicadores (KPIs) e Visões
